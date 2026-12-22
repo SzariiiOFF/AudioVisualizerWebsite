@@ -1,0 +1,41 @@
+body
+{
+    min-height: 100vh;
+    background-image: radial-gradient(rgb(75, 0, 100), rgb(25, 0, 50));
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.audioHolder
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.audioHolder audio
+{
+    margin-top: 15px;
+}
+
+.audioHolder input
+{
+    color: white;
+}
+
+.visualizer
+{
+    border: 2.5px dashed rgb(100, 0, 150);
+    width: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.visualizer canvas
+{
+    margin: 15px 15px;
+}

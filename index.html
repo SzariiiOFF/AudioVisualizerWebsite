@@ -6,9 +6,13 @@
         <link rel="stylesheet" href="style.css">
     </head>
     <body>
-        <input type="file" id="file" accept="audio/*">
-        <audio id="audio" controls></audio>
-        <canvas id="canvas" width="800" height="300"></canvas>
+        <div class="audioHolder">
+            <input type="file" id="file" accept="audio/*">
+            <audio id="audio" controls></audio>
+        </div>
+        <div class="visualizer">
+            <canvas id="canvas" width="700" height="300"></canvas>
+        </div>
 
         <script src="main.js"></script>
     </body>
