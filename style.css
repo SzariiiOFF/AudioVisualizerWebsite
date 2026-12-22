@@ -21,21 +21,23 @@ body
     margin-top: 15px;
 }
 
-.audioHolder input
+input
 {
     color: white;
 }
 
 .visualizer
 {
+    display: flex;
     border: 2.5px dashed rgb(100, 0, 150);
     width: auto;
-    display: flex;
     justify-content: center;
     align-items: center;
 }
 
 .visualizer canvas
 {
-    margin: 15px 15px;
+    height: 100%;
+    width: 100%;
+    margin: 25px 25px;
 }
